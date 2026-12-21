@@ -510,6 +510,9 @@ TDM-GCC-64_tdm64-gcc-10.3.0-2.7z (merge into msys)
 msys_v11_retroarch_build_64.7z  
 msys_v11_retroarch_build_32.7z  
 
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_32_20261221.7z    
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_64_20261221.7z  
+
 onscripter_cn_test.zip
 onscripter_jp_test.zip
 ```
@@ -627,6 +630,7 @@ RetroArch_aarch64.apk
 RetroArch-Win64-setup.exe  
 TDM-GCC-64_tdm64-gcc-10.3.0-2.7z  
 msys_v11_retroarch_build_64.7z  
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_64_20261221.7z   
 gcc  10.3.0 (tdm64-1), msys  
 $ make MIYOO=0 clean && make MIYOO=0  
 modify Makefile with -m64  
@@ -636,6 +640,7 @@ keep only one dll file in cores
 * Windows 32bit, 1.19.1, win10      
 RetroArch.7z, RetroArch-Win32, gcc version 5.1.0 (tdm-1), msys  
 msys_v11_retroarch_build_32.7z  
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_32_20261221.7z    
 $ make MIYOO=0 clean && make MIYOO=0  
 modify Makefile with -m32  
 NOTE: don't put two files with same prefix file name in cores folder (like onscripter_libretro.dllxxxx),    
@@ -768,6 +773,8 @@ https://github.com/weimingtom/onscripter-libretro_fork/blob/master/onscripter-li
 
 ## (TODO) MINGW build toolchains (for building .dll files for Windows), need to be uploaded  
 * (TODO) upload msys_v11_retroarch_build_64.7z and msys_v11_retroarch_build_32.7z    
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_32_20261221.7z    
+https://github.com/weimingtom/onscripter-libretro_fork/releases/download/v20250701/msys_v11_retroarch_build_64_20261221.7z   
 * mingw32 and mingw64 build tool, I use a mod version of msys_v11 (mixing msys_v11 and TDM-GCC)  
 https://code.google.com/archive/p/ossbuild/downloads?page=2  
 https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/ossbuild/msys_v11.7z  
