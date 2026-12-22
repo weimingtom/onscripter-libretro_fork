@@ -837,3 +837,8 @@ out_bin/arkos_aarch64_not_by_me/onscripter_libretro_20251208.so
 * ONS_LUA_HANDLER_PTR, onsyuri_mouse_joybtn  
 Using strings.exe -n 8 onsyuri_libretro.so, see https://github.com/christianhaitian/retroarch-cores/blob/master/aarch64/onsyuri_libretro.so.zip    
 out_bin/arkos_aarch64_not_by_me/onsyuri_libretro_20251207.so  
+
+## (TODO) Use w64devkit
+* https://github.com/skeeto/w64devkit
+* https://www.52pojie.cn/thread-1962073-1-1.html
+* https://github.com/wojiaodbqni5213/Moonreel/blob/main/core/Makefile
